@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Связь | ÉLIXIR BOUQUET</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;600&family=Syne:wght@400;500;700&family=Manrope:wght@200;300;400;500&display=swap" rel="stylesheet">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="noise"></div>
+
+    <header class="luxury-nav mix-blend">
+        <a href="index.html" class="logo">ÉLIXIR</a>
+        <nav class="nav-links">
+            <a href="index.html">Главная</a>
+            <a href="gallery.html">Коллекция</a>
+            <a href="contacts.html" class="active">Связь</a>
+        </nav>
+        <button class="burger-menu-btn" id="burger-toggle">
+            <i class="ph ph-list"></i>
+        </button>
+    </header>
+
+    <div class="fullscreen-menu" id="mobile-menu">
+        <button class="close-menu-btn" id="burger-close">
+            <i class="ph ph-x"></i>
+        </button>
+        <nav class="mobile-nav-links">
+            <a href="index.html">Главная</a>
+            <a href="gallery.html">Коллекция</a>
+            <a href="contacts.html" class="active">Связь</a>
+        </nav>
+    </div>
+
+    <main class="contact-page">
+        <div class="contact-grid">
+            <div class="contact-info">
+                <h1 class="gsap-reveal">Initiate<br>Contact</h1>
+                <div class="c-details gsap-fade">
+                    <p>Флористическое ателье ÉLIXIR BOUQUET открыто для работы со сложными частными заказами, фито-консалтингом коммерческой недвижимости и авторским сопровождением закрытых мероприятий.</p>
+                    <p><strong>Адрес главной лаборатории:</strong><br>Москва, Кутузовский проспект 2/1, галерея «Искусство форм»</p>
+                    <p><strong>Консьерж-линия:</strong><br>+7 (495) 123-45-67</p>
+                    <p><strong>Электронный адрес:</strong><br>concierge@elixirbouquet.ru</p>
+                </div>
+            </div>
+            
+            <div class="contact-form gsap-fade">
+                <form class="luxury-interactive-form">
+                    <div class="input-line">
+                        <input type="text" placeholder="Ваше имя / Компания" required>
+                        <span class="animated-underline"></span>
+                    </div>
+                    <div class="input-line">
+                        <input type="email" placeholder="E-mail для связи" required>
+                        <span class="animated-underline"></span>
+                    </div>
+                    <div class="input-line">
+                        <textarea placeholder="Опишите масштаб вашего события, желаемую цветовую гамму букета или техническое задание для флористов..." rows="4" required></textarea>
+                        <span class="animated-underline"></span>
+                    </div>
+                    <button type="submit" class="magnetic-wrap" style="border: none; background: transparent;">
+                        <div class="btn-magnetic">
+                            <span class="btn-text">Отправить</span>
+                        </div>
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <section class="faq-section">
+            <div class="faq-header gsap-fade">
+                <span class="section-number">03 // DETAILS</span>
+                <h2>Маленькие, но важные детали</h2>
+            </div>
+            <div class="faq-accordion-container">
+                <div class="faq-accord-item gsap-fade">
+                    <button class="faq-accord-trigger">
+                        <span class="faq-accord-num">01</span>
+                        <span class="faq-accord-title">Сколько простоит такая красота?</span>
+                        <span class="faq-accord-icon"><i class="ph ph-plus"></i></span>
+                    </button>
+                    <div class="faq-accord-content">
+                        <div class="faq-accord-content-inner">
+                            Мы используем специальную очищенную воду и бережно дезинфицируем каждый стебель, поэтому наши цветы будут радовать вас от 8 до 14 дней. Всё напрямую зависит от выбранного вами сорта и соблюдения базовых комнатных условий.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-accord-item gsap-fade">
+                    <button class="faq-accord-trigger">
+                        <span class="faq-accord-num">02</span>
+                        <span class="faq-accord-title">Можно ли собрать что-то уникальное под мой интерьер?</span>
+                        <span class="faq-accord-icon"><i class="ph ph-plus"></i></span>
+                    </button>
+                    <div class="faq-accord-content">
+                        <div class="faq-accord-content-inner">
+                            Конечно. Наша студия обожает кастомные и концептуальные проекты. Мы с радостью разработаем для вас индивидуальный эскиз букета или интерьерной инсталляции, которая безупречно впишется в геометрию вашего дома или офиса.
+                        </div>
+                    </div>
+                </div>
+
+                <div class="faq-accord-item gsap-fade">
+                    <button class="faq-accord-trigger">
+                        <span class="faq-accord-num">03</span>
+                        <span class="faq-accord-title">Как работает доставка-сюрприз (инкогнито)?</span>
+                    </button>
+                    <div class="faq-accord-content">
+                        <div class="faq-accord-content-inner">
+                            Если вы хотите сохранить тайну своего подарка, мы гарантируем полную анонимность. Получатель увидит только роскошные цветы и запечатанный конверт из плотного хлопка с вашим посланием. Ваши личные данные останутся строго между нами.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
